@@ -1,0 +1,1 @@
+{"version":3,"file":"Event.d.ts","sourceRoot":"","sources":["../../src/types/Event.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,KAAK;IAClB,IAAI,EAAE,MAAM,CAAC;IACb,IAAI,CAAC,EAAE,OAAO,CAAC;IACf,OAAO,EAAE,CAAC,GAAG,IAAI,EAAE,GAAG,EAAE,KAAK,OAAO,CAAC,IAAI,CAAC,CAAC;CAC9C"}
